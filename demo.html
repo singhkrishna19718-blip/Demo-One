@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up page</title>
+    <style>
+        body {
+            background: linear-gradient(to left, black, tomato);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        #d1 {
+            border: 4px solid white;
+            width: 1300px;
+            height: 600px;
+            border-radius: 40px;
+            margin-top: 50px;
+            margin-left: 100px;
+            display: flex;
+            gap: 30px;
+            background-color: white;
+        }
+
+        #d2 {
+            border: 1px solid transparent;
+            width: 700px;
+            height: 550px;
+            background-image: url(img.jpg);
+            background-size: cover;
+            margin-top: 25px;
+            margin-left: 20px;
+            border-radius: 20px;
+            color: white;
+        }
+
+        #d3 {
+            border: 1px solid transparent;
+            width: 500px;
+            height: 550px;
+            margin-top: 25px;
+            justify-content: center;
+            justify-items: center;
+            border-left: 2px solid black;
+        }
+        
+        input {
+            border: 2px solid rgb(146, 145, 145);
+            width: 300px;
+            height: 40px;
+            margin-top: 5px;
+            border-radius: 20px;
+            font-size: 15px;
+            padding-left: 10px;
+        }
+
+        #in1 {
+            margin-left: 20px;
+        }
+
+        #in2 {
+            margin-left: 30px;
+        }
+
+        #in3 {
+            margin-left: 25px;
+        }
+
+        label {
+            margin-left: 40px;
+        }
+
+        #button {
+            border: 1px solid transparent;
+            width: 300px;
+            height: 50px;
+            border-radius: 20px;
+            margin-left: 70px;
+            background: linear-gradient(to right, tomato, black);
+            color: white;
+        }
+
+        nav {
+            margin-top: 20px;
+            padding-left: 40px;
+        }
+
+        #span1 {
+            margin-left: 300px;
+        }
+
+        #span2 {
+            border: 1px solid white;
+            width: 120px;
+            height: 45px;
+            border-radius: 30px;
+            margin-left: 30px;
+            background-color: transparent;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 15px;
+            font-style:oblique;
+            text-align: center;
+        }
+
+        option {
+            background-color: black;
+        }
+
+        #h2 {
+            margin-top: 100px;
+        }
+
+        #button2 {
+            border: 1px solid black;
+            width: 50px;
+            height: 50px;
+            border-bottom: none;
+            border-top: none;
+            border-left: none;
+            border-right: none;
+            background-color: transparent;
+            margin-left: 190px;
+        }
+
+        #but1 {
+           border: 1px solid white;
+           width: 50px;
+           height: 50px;
+           border-radius: 50%;
+           background-color: transparent;
+            color: white;
+        }
+
+        #nav2 {
+            margin-top: 200px;
+            padding-left: 295px;
+        }
+    </style>
+    <script>
+        var a = ["krishna", "amit", "deepak", "shivam"];
+        var b = ["krishna@gmail.com", "amit@gmail.com", "deepak@gmail.com", "shivam@gmail.com"];
+        var c = [1234567890, 1235678901, 1236789012, 1237890123];
+        var d = [1234, 1235, 1236, 1237];
+
+        function b1() {
+            a1 = document.f1.i1.value
+            a2 = document.f1.i2.value
+            a3 = document.f1.i3.value
+            a4 = document.f1.i4.value
+            c = 0;
+
+            for(i=0; i<=3; i++) {
+                if(a1 == a[i] && a2 == b[i] && a3 == c[i] && a4 == d[i]) {
+                    c = c+1;
+                }
+            }   if(c == 0) {
+                alert("invailid");
+            }
+
+        }
+    </script>
+</head>
+<body>
+    <div id="d1">
+        <div id="d2">
+            <nav>
+                <span><b>UISOCIAL</b></span>
+                <span id="span1">Sing Up</span>
+                <span><select id="span2"><option>India</option><option>America</option><option>Chaina</option><option>Germani</option></select></span>
+            </nav>
+            <h1 id="h2" align="center"><b>Hi Designers</b></h1>
+            <p align="center">Welcome to UISOCIAL</p>
+            <nav id="nav2">
+                <span><input id="but1" type="button" value="<-" onclick="b2()"></span> <span><input id="but1" type="button" value="->" onclick="b3()"></span>
+            </nav>
+        </div>
+        <div id="d3">
+            <form name="f1">
+                <h1 id="h1" align="center">Sign Up</h1>
+                <br>
+                <label>User Id :</label>
+                <input id="in1" type="text" name="i1" placeholder="Enter your Uder id">
+                <br><br>
+                <label>Email :</label>
+                <input id="in2" type="email" name="i2" placeholder="Enter your Email">
+                <br><br>
+                <label>Phone :</label>
+                <input id="in3" type="number" name="i3" placeholder="Enter your Phone..">
+                <br><br>
+                <label>Password :</label>
+                <input id="in4" type="password" name="i4" placeholder="Enter your Password">
+                <p align="center">or</p>
+                <input id="button" type="button" value="Sign in" onclick="b1()">
+                <br>
+                <input id="button2" type="reset" value="clear" >
+            </form>
+        </div>
+    </div>
+</body>
+</html>

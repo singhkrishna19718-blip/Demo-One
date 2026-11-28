@@ -1,3 +1,3 @@
-let Name = "krishna singh";
+let age = 18;
 
-console.log(Name);
+console.log(age);

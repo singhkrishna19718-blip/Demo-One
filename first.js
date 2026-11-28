@@ -1,1 +1,3 @@
-console.log("krishna");
+let Name = "krishna singh";
+
+console.log(Name);
